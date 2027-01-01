@@ -4,9 +4,8 @@
 
 **Software Engineer** · building open-source tools for the web, AI &amp; Solana
 
-[![X](https://img.shields.io/badge/X-@loxtmozzi-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/loxtmozzi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-1F6FEB?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-blush-nine-53.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-moazamdotdev-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/moazamdotdev)
+[![X](https://img.shields.io/badge/@loxtmozzi-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/loxtmozzi)
+[![GitHub](https://img.shields.io/badge/moazamdotdev-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/moazamdotdev)
 
 </div>
 
