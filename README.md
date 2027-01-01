@@ -17,7 +17,7 @@
 
 I'm a software engineer from Pakistan. I turn ideas into products, from shadcn/ui tooling and AI chat interfaces to Solana apps, and share the useful parts as open source.
 
-Most of my work lives in private repositories: full-stack, AI and Web3 applications built end to end, from MVP to large-scale production.
+I build full-stack, AI and Web3 applications end to end, from MVP to large-scale production.
 
 Right now I'm building **[Shadway](https://shadway.celvoid.com)**, a place to discover the best websites built with shadcn/ui, along with a few other things that are still cooking.
 
