@@ -31,12 +31,12 @@ Right now I'm building **[Shadway](https://shadway.celvoid.com)**, a place to di
 
 | Project | What it is |
 | --- | --- |
-| **[Shadway](https://github.com/moazamdotdev/shadway)** · [live](https://shadway.celvoid.com) | Discover the best websites built with shadcn/ui — plus component generation and a component library. |
+| **[Shadway](https://github.com/moazamdotdev/shadway)** | Discover the best websites built with shadcn/ui — plus component generation and a component library. |
 | **[4chat](https://github.com/moazamdotdev/4chat)** | Open-source AI chat interface built with Next.js, the AI SDK and shadcn/ui. |
 | **[sushi-releases](https://github.com/moazamdotdev/sushi-releases)** | Installers for the Sushi desktop app. |
-| **[Remixify](https://github.com/moazamdotdev/Remixify)** · [live](https://remixify-ten.vercel.app) | Slowed + reverb and bass-boosted music editing on top of a Spotify-style UI. |
-| **[web3-wallet-connect](https://github.com/moazamdotdev/web3-wallet-connect)** · [live](https://web3-wallet-connect-six.vercel.app) | Multi-wallet Web3 connector with Next.js 15, Tailwind CSS and Reown AppKit. |
-| **[solana-launchpad](https://github.com/moazamdotdev/solana-launchpad)** · [live](https://solana.shadway.online) | A minimal launchpad for creating and launching new Solana tokens. |
+| **[Remixify](https://github.com/moazamdotdev/Remixify)** | Slowed + reverb and bass-boosted music editing on top of a Spotify-style UI. |
+| **[web3-wallet-connect](https://github.com/moazamdotdev/web3-wallet-connect)** | Multi-wallet Web3 connector with Next.js 15, Tailwind CSS and Reown AppKit. |
+| **[solana-launchpad](https://github.com/moazamdotdev/solana-launchpad)** | A minimal launchpad for creating and launching new Solana tokens. |
 
 ## Stack
 
