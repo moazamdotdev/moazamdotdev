@@ -8,7 +8,7 @@
       <sub>me calling AI slop "production architecture"</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/pigeon-walk.gif" height="240" alt="Pigeon in a puffer jacket walking along a ledge" />
+      <img src="assets/jacket-pigeon.gif" height="240" alt="Pigeon in a puffer jacket walking along a ledge" />
       <br />
       <sub>me shipping it anyway, the tests are green</sub>
     </td>
