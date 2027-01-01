@@ -19,8 +19,6 @@ I'm a software engineer from Pakistan. I design and ship production software end
 
 I work across the entire stack with AI as a force multiplier. Claude, Codex and LLM APIs are part of my daily workflow, which lets me move fast without compromising architecture, reliability or performance.
 
-Right now I'm building **[Shadway](https://shadway.celvoid.com)**, a place to discover the best websites built with shadcn/ui, along with a few other things that are still cooking.
-
 </td>
     <td width="38%" align="center" valign="middle">
       <img src="assets/doctor-pigeon.gif" width="240" alt="Doctor pigeon walking down a hospital hallway" />
