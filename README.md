@@ -32,9 +32,6 @@ I work across the entire stack with AI as a force multiplier. Claude, Codex and 
 | --- | --- |
 | **[Shadway](https://github.com/moazamdotdev/shadway)** | Discover the best websites built with shadcn/ui, plus component generation and a component library. |
 | **[4chat](https://github.com/moazamdotdev/4chat)** | Open-source AI chat interface built with Next.js, the AI SDK and shadcn/ui. |
-| **[sushi-releases](https://github.com/moazamdotdev/sushi-releases)** | Installers for the Sushi desktop app. |
-| **[Remixify](https://github.com/moazamdotdev/Remixify)** | Slowed + reverb and bass-boosted music editing on top of a Spotify-style UI. |
-| **[web3-wallet-connect](https://github.com/moazamdotdev/web3-wallet-connect)** | Multi-wallet Web3 connector with Next.js 15, Tailwind CSS and Reown AppKit. |
 | **[solana-launchpad](https://github.com/moazamdotdev/solana-launchpad)** | A minimal launchpad for creating and launching new Solana tokens. |
 
 ---
