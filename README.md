@@ -15,9 +15,9 @@
 
 ## Hey, I'm Moazam
 
-I'm a software engineer from Pakistan. I turn ideas into products, from shadcn/ui tooling and AI chat interfaces to Solana apps, and share the useful parts as open source.
+I'm a software engineer from Pakistan. I design and ship production software end to end: full-stack platforms, AI-powered products and on-chain systems, taking them from a rough idea to large-scale deployments across fintech, healthcare, government services and education.
 
-I build full-stack, AI and Web3 applications end to end, from MVP to large-scale production.
+I work across the entire stack with AI as a force multiplier. Claude, Codex and LLM APIs are part of my daily workflow, which lets me move fast without compromising architecture, reliability or performance.
 
 Right now I'm building **[Shadway](https://shadway.celvoid.com)**, a place to discover the best websites built with shadcn/ui, along with a few other things that are still cooking.
 
