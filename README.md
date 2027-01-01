@@ -26,14 +26,6 @@ I work across the entire stack with AI as a force multiplier. Claude, Codex and 
   </tr>
 </table>
 
-## Things I've built
-
-| Project | What it is |
-| --- | --- |
-| **[Shadway](https://github.com/moazamdotdev/shadway)** | Discover the best websites built with shadcn/ui, plus component generation and a component library. |
-| **[4chat](https://github.com/moazamdotdev/4chat)** | Open-source AI chat interface built with Next.js, the AI SDK and shadcn/ui. |
-| **[solana-launchpad](https://github.com/moazamdotdev/solana-launchpad)** | A minimal launchpad for creating and launching new Solana tokens. |
-
 ---
 
 <div align="center">
