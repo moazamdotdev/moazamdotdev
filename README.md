@@ -56,15 +56,6 @@ Right now I'm building **[Shadway](https://shadway.celvoid.com)**, a place to di
 
 </div>
 
-## GitHub
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=moazamdotdev&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Moazam's GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moazamdotdev&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
-
-</div>
-
 ---
 
 <div align="center">
